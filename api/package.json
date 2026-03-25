@@ -1,0 +1,7 @@
+{
+  "name": "culiga-recipe-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Recipe card HTML renderer API for Culiga Recipe Design Skill",
+  "engines": { "node": ">=18" }
+}
